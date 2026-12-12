@@ -1,0 +1,1 @@
+# Keep empty data directory tracked; populated by download_dataset.py, preprocess_dataset.py, and FAISS memory

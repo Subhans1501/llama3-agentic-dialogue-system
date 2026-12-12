@@ -1,0 +1,33 @@
+# ==========================================
+# Core Agentic Runtime & Local LLM Inference
+# ==========================================
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-huggingface>=0.0.3
+llama-cpp-python>=0.2.77
+huggingface-hub>=0.23.0
+
+# ==========================================
+# Persistent Vector Memory (FAISS + Embeddings)
+# ==========================================
+faiss-cpu>=1.8.0
+sentence-transformers>=2.7.0
+
+# ==========================================
+# Tools & Web Interface
+# ==========================================
+wikipedia>=1.4.0
+streamlit>=1.35.0
+python-dotenv>=1.0.1
+
+# ==========================================
+# Data Pipeline, Baseline & Evaluation
+# ==========================================
+numpy>=1.26.0
+pandas>=2.2.0
+pyarrow>=15.0.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+torch>=2.2.0
+transformers>=4.41.0
